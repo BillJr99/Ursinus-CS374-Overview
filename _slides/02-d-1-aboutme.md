@@ -17,5 +17,3 @@ transition: zoom
         </span>        
     </p>
 </div>
-
-<img src="./images/cats.jpg" width="30%" />

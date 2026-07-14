@@ -8,7 +8,3 @@ transition: zoom
 
 - The provenance of modern conveniences 
   - Conditionals and Loops
-
-- Programming paradigms
-
-- Algorithms that read, translate, and execute code
