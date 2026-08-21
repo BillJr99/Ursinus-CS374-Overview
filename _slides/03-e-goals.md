@@ -4,11 +4,11 @@ transition: zoom
 
 ## What this Course is About
 
-```
-00100000000010100000000000000101 # li t2 5
-10101111110010100000000000000000 # sw
-10001111110010100000000000000000 # lw
-00000001010010100000000000011000 # mult
-00000000000000000101000000010010 # mflo t2
-10101111110010100000000000000100 # sw 4(fp)
-```
+- The evolution of programming languages from assembly language to intermediate languages to our favorite high level languages
+
+- The provenance of modern conveniences
+  - Conditionals and Loops
+
+- Programming paradigms
+
+- Algorithms that read, translate, and execute code

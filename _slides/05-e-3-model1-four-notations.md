@@ -2,17 +2,24 @@
 transition: zoom
 ---
 
-## Model 1: One Idea, Four Notations (cont.)
+## Model 1: One Idea, Four Notations
 
-**Python OO style:**
+Continuing with the same `nums`:
+
+**Object-oriented:**
 ```python
-nums = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
-
-class VowelCounter:  # reusing class structure for illustration
+class EvenSquares:
     def __init__(self, data): self.data = data
-    def sum_even_squares(self):
+    def total(self):
         return sum(x*x for x in self.data if x % 2 == 0)
 
-vc = VowelCounter(nums)
-print(vc.sum_even_squares())  # 220
+print(EvenSquares(nums).total())  # 220
+```
+
+**Scheme-style functional:**
+```python
+from functools import reduce
+even = filter(lambda x: x % 2 == 0, nums)
+squared = map(lambda x: x * x, even)
+print(reduce(lambda a, b: a + b, squared, 0))  # 220
 ```

@@ -2,6 +2,10 @@
 transition: zoom
 ---
 
-## 1. Languages All the Way Down (cont.)
+## 1. Languages All the Way Down: Three Payoffs
 
-**You already speak several.** Python, probably Java or C, perhaps SQL or regular expressions; each made different choices. Studying *principles* of programming languages means learning the design space itself, so that the next language you meet (or invent) is a configuration of familiar choices rather than a new world.
+**First**, you become a better programmer in every language, because you see through syntax to the semantics beneath.
+
+**Second**, you become able to *build* languages: configuration formats, query languages, and domain-specific notations are everyday engineering artifacts.
+
+**Third**, you join an intellectual tradition connecting logic, linguistics, and computing, from the lambda calculus of the 1930s to the languages being designed this year.
